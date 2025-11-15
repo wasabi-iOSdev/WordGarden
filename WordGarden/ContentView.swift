@@ -33,6 +33,7 @@ struct ContentView: View {
                 .multilineTextAlignment(.center)
                 .padding()
             
+            
             //TODO: Switch to wordsToGuess[currentWord]
             Text("_ _ _ _ _")
                 .font(.title)
